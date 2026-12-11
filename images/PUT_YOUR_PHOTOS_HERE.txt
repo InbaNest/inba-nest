@@ -1,0 +1,8 @@
+Drop your photo files in this folder.
+
+See README.md in the main project folder for exact filenames to use
+(e.g. 2bhk-1.jpg, single-1.jpg, compact-1.jpg, kitchen-1.jpg, common-1.jpg)
+so they show up on the site automatically.
+
+You can delete this text file once you've added real photos — it's not
+used by the website itself.
