@@ -94,20 +94,27 @@
 
   /* ---------- Hero ---------- */
   .hero{
-    position:relative;min-height:100vh;display:flex;align-items:center;
-    color:#fff;overflow:hidden;
+    position:relative;min-height:100vh;display:flex;align-items:flex-end;
+    padding-bottom:16vh;color:#fff;overflow:hidden;
   }
   .hero .media-slot{position:absolute;inset:0;z-index:0;}
   .hero .media-slot img{width:100%;height:100%;object-fit:cover;}
   .hero .ph-fallback{background:linear-gradient(135deg,#12747c,#0a4d52);}
   .hero-overlay{
     position:absolute;inset:0;z-index:1;
-    background:linear-gradient(180deg, rgba(11,42,45,.35) 0%, rgba(11,42,45,.15) 40%, rgba(9,52,56,.85) 100%);
+    background:linear-gradient(180deg, rgba(11,42,45,.40) 0%, rgba(11,42,45,.05) 38%, rgba(9,52,56,.38) 68%, rgba(9,52,56,.68) 100%);
   }
   .hero-content{position:relative;z-index:2;text-align:center;max-width:820px;margin:0 auto;padding:0 28px;}
-  .hero h1{color:#fff;font-size:clamp(2.4rem,6vw,4.2rem);font-weight:300;letter-spacing:.01em;}
-  .hero p.lede{color:rgba(255,255,255,.92);font-size:1.08rem;max-width:600px;margin:0 auto 30px;}
+  .hero h1{color:#fff;font-size:clamp(2.2rem,5.5vw,3.8rem);font-weight:300;letter-spacing:.01em;text-shadow:0 2px 18px rgba(0,0,0,.5);}
+  .hero p.lede{text-shadow:0 1px 10px rgba(0,0,0,.55);color:rgba(255,255,255,.95);font-size:1.08rem;max-width:600px;margin:0 auto 30px;}
   .hero .cta-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+
+  .launch-badge{
+    display:inline-block;margin-bottom:22px;padding:10px 30px;border-radius:999px;
+    background:rgba(11,42,45,.35);color:#fff;font-weight:800;border:2.5px solid #fff;
+    font-size:clamp(1rem,2.4vw,1.35rem);letter-spacing:.22em;text-transform:uppercase;
+    text-shadow:0 2px 10px rgba(0,0,0,.45);
+  }
 
   /* ---------- Feature strip ---------- */
   .feature-strip{background:var(--teal);color:#fff;}
@@ -267,7 +274,7 @@
   <div class="media-slot" data-hero></div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <span class="eyebrow" style="color:#fff;opacity:.9;">Launching Soon</span>
+    <span class="launch-badge">Launching Soon</span>
     <h1>Your Nest in Trichy is Almost Ready</h1>
     <p class="lede">Fully furnished service apartments for short and long stays — spacious air-conditioned rooms, a homely feel, and just minutes from Trichy Airport and the ELCOT IT Park. From the team behind Inba Nest.</p>
     <div class="cta-row">
